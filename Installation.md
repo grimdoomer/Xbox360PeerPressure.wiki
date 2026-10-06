@@ -15,12 +15,15 @@ To setup your USB stick for install follow these steps:
 ## Softmod Extras
 The softmod installer can also be used to install additional homebrew applications and set various softmod configuration options for your initial install. This makes it easy to automate the process of installing a homebrew dashboard and configuring the softmod to boot to it. In the BadUpdatePayload\SoftmodExtras folder you'll find a SoftmodExtras.ini file which acts as a catalogue file containing information on extra homebrew applications.
 
-Each item described in the ini file will appear as a selectable option when running the installer. Add as many items as you want and you can select exactly which ones to install in the installer UI. The ini file provides an example for setting up aurora and getting the installer to set it as your default dashboard (you'll need to provide the aurora files yourself). 
+Each item described in the ini file will appear as a selectable option when running the installer. Add as many items as you want and you can select exactly which ones to install in the installer UI. The ini file provides an example for setting up aurora and getting the installer to set it as your default dashboard (you'll need to provide the aurora files yourself). The softmod installer also comes with xell pre-bundled.
 
 # Running the Installer
 Plug the USB stick into your console and you should see the Rock Band Blitz demo in the Games section of the dashboard. Launch the Rock Band Blitz demo and press A at the title screen. You should see the text "Running exploit..." and the LEDs on the console's ring of light should flash a few times. After that the installer should appear on screen. If it doesn't it's likely that the USB stick wasn't setup properly and files are in the wrong location.
 
 The installer will print out a bunch of information, make you accept a disclaimer, and then you'll be at the main menu. From here you can create a system backup, install/uninstall the softmod, and format your HDD. The first thing you'll want to do is create a system backup which will save your console's CPU key, NAND image, and HDD security sectors to your USB stick.
+
+> [!NOTE]
+> The softmod installer creates a log file at `BadUpdatePayload\Log.txt` on the USB stick. If you encounter errors while running the installer this log file may contain additional information about the issue.
 
 > [!IMPORTANT]
 > The NAND dump and CPU key are your console's life blood, back them up and DO NOT lose them! If anything goes wrong with your console you will need these files to recover.
@@ -40,6 +43,12 @@ This menu is for installing the softmod and has the following options:
 - Console Only: installs only the console portion of the exploit, used when you already have a HDD with peer pressure installed on it.
 - HDD Only: installs only the HDD portion of the exploit, used when setting up a new HDD for use in a console with peer pressure already installed.
 - Extras Only: installs only the selected extra homebrew items, used when you just want to install homebrew to the HDD.
+
+If you're using an unformatted HDD you'll first need to format it to FATX using the Format HDD option from the main menu. Once the drive is formatted you can continue with the installation process.
+
+For a new install you can leave the default selections set, optionally you can check "Install Extras" and select xell (this will allow you to boot xell when powering on the console via the eject button), and then select "Full Install". Once the install process finishes you can click okay and then a message should appear saying the console SMC needs to be reset. Either select okay or let the 5 second timer finish and your console will be powered off. 
+
+Once it powers off wait at least 5 seconds before turning it back on so the SMC can reset itself. When your turn your console back on you should see some LEDs on the ring of light flash a few times and then the boot animation should play. If you setup a homebrew dashboard via the softmod extras the console should boot right to it, otherwise it'll boot directly to the MS dashboard. If you press the guide button on the controller, navigate over to the Settings tab, you should see a "Softmod Settings" option which can be used to configure a homebrew dashboard (among other settings). And that's it, your console now has peer pressure installed.
 
 ## Startup Repair
 
