@@ -47,6 +47,13 @@ Once it powers off wait at least 5 seconds before turning it back on so the SMC 
 If you press the guide button on the controller, navigate over to the Settings tab, you should see a "Softmod Settings" option which can be used to configure a homebrew dashboard (among other settings). And that's it, your console now has peer pressure installed.
 
 ## Startup Repair
+This menu can be used to diagnose and repair issues that may prevent the softmod from booting. When you first navigate to this menu the installer will scan your console NAND image and HDD and try to detect issues that would prevent the softmod from booting. If any issues are found you'll be given options to repair the console and/or HDD installs.
+
+Depending on what issues are found the Startup Repair menu will have the following options:
+- Repair console install: if issues with the console install were found this option can be selected to repair them.
+- Repair HDD install: if issues with the HDD install were found this option can be selected to repair them.
+- Repair boot animation: if issues with the boot animation were found this option can be selected to repair them.
+- Repair Startup Issues: repairs issues based on the selected options.
 
 ## Uninstall Softmod
 This menu is for uninstalling the softmod and has the following options:
@@ -57,7 +64,7 @@ This menu is for uninstalling the softmod and has the following options:
 - Uninstall Without Backup: this option will uninstall without using a system backup.
 
 ## Format HDD
-This menu is for formatting an unofficial HDD and can be used to format drives using the FATX file system with up to 2TBs of usable space.
+This menu is for formatting an unofficial HDD and can be used to format drives using the FATX file system with up to 2TBs of usable space. The installer will not let you format an official HDD as this will invalidate the genuine security sector data.
 
 > [!CAUTION]
 > Formatting your HDD will erase all data that's currently on it, please make sure to backup any data you care about before formatting your HDD.
@@ -70,4 +77,6 @@ There's two ways to create the system backup:
 1. By selecting the "Create System Backup" option on the Install Softmod page. This will create the system backup as part of the install process.
 2. By selecting the "Create System Backup" option on the main menu. This will create the system backup without going through the install process allowing you to verify the backup is valid before continuing.
 
-Note that when creating the system backup the installer will save your console's NAND image to the USB stick, then read it back and compare it against the console to make sure it was written successfully (read twice and verify). If you want to inspect it yourself before installing the softmod you'll want to create the system backup using the "Create System Backup" option from the main menu. The system backup files can be found in the `BadUpdatePayload\SystemBackups` folder on your USB stick. The NAND image and CPU key will be saved in a folder named with console's serial number, and the HDD backup will be saved in `BadUpdatePayload\SystemBackups\HDD` using the HDD serial number as the file name.
+Note that when creating the system backup the installer will save your console's NAND image to the USB stick, then read it back and compare it against the console to make sure it was written successfully (read twice and verify). If you want to inspect it yourself before installing the softmod you'll want to create the system backup using the "Create System Backup" option from the main menu. 
+
+The system backup files can be found in the `BadUpdatePayload\SystemBackups` folder on your USB stick. The NAND image and CPU key will be saved in a folder named with console's serial number, and the HDD backup will be saved in `BadUpdatePayload\SystemBackups\HDD` using the HDD serial number as the file name.
