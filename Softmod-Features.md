@@ -1,4 +1,3 @@
-# Basic Features
 Peer Pressure uses a custom set of OS patches I wrote myself. It should have parity with the freeboot/dashlaunch patch sets but there may be some things I missed. Here is a full list of what's been patched in the OS:
 - Memory page protections removed.
   - Xex pages are marked RWX.
