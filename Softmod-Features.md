@@ -45,22 +45,22 @@ Peer pressure has a flash write protection mechanism which prevents writing to t
 Additionally trying to run tools like Flash360 or Simple 360 Nand Flasher will display a warning message to inform the user that the application will write to the system NAND and could prevent their console from booting if used incorrectly.
 
 # Booting Xell
-By default booting the console by pressing the eject button (without the sync button) will boot the console normally. You can change this behavior in the System menu of the Softmod Settings app. You'll also need to setup the boot.ini file located in the Hdd1:\PeerPressure\OtherOS folder. This ini file can contain one or more boot options that point to different xell binaries which you'll be able to select in the softmod settings app. The idea is you can have multiple xell binaries (to boot linux, etc.) and choose which one you want to boot via the eject button. The boot.ini file contains additional documentation for how to setup the boot option entries.
+By default booting the console by pressing the eject button (without the sync button) will boot the console normally. You can change this behavior in the System menu of the Softmod Settings app. You'll also need to setup the boot.ini file located in the `Hdd1:\PeerPressure\OtherOS` folder. This ini file can contain one or more boot options that point to different xell binaries which you'll be able to select in the softmod settings app. The idea is you can have multiple xell binaries (to boot linux, etc.) and choose which one you want to boot via the eject button. The boot.ini file contains additional documentation for how to setup the boot option entries.
 
 # DLL Sideloading
 Any time a game is loaded peer pressure will search for a sideload ini file in the following locations:
-1. <game xex directory>\sideload.ini
-2. <game xex directory>\<title id>.ini
-3. Hdd1:\PeerPressure\SideLoading\<title id>.ini
+1. `<game xex directory>\sideload.ini`
+2. `<game xex directory>\<title id>.ini`
+3. `Hdd1:\PeerPressure\SideLoading\<title id>.ini`
 
-Where <game xex directory> is the directory containing the game xex file or package (GOD, arcade, etc.) the game xex is in, and <title id> is the title id of the game. For example:
-- Hdd1:\games\halo 3\sideload.ini
-- Hdd1:\games\halo 3\4d5307e6.ini
-- Hdd1:\Content\0000000000000000\58410A34\000D0000\sideload.ini
-- Hdd1:\Content\0000000000000000\58410A34\000D0000\58410a34.ini
-- Hdd1:\PeerPressure\SideLoading\58410a34.ini
+Where `<game xex directory>` is the directory containing the game xex file or package (GOD, arcade, etc.) the game xex is in, and `<title id>` is the title id of the game. For example:
+- `Hdd1:\games\halo 3\sideload.ini`
+- `Hdd1:\games\halo 3\4d5307e6.ini`
+- `Hdd1:\Content\0000000000000000\58410A34\000D0000\sideload.ini`
+- `Hdd1:\Content\0000000000000000\58410A34\000D0000\58410a34.ini`
+- `Hdd1:\PeerPressure\SideLoading\58410a34.ini`
 
-The first file found that contains an applicable dll config entry will be used to side load the specified dll into the xex process. The side load config files allow you to specify the title id, media id, and version numbers for a dll you want to load any time a specific game is loaded. This can be used to load homebrew dlls that do things like re-implement online services for games, fix bugs, etc., any time that game is loaded. Using the various config options you can specify which versions of the game the dll applies to. For more information on the config file format see the example provided at Hdd1:\PeerPressure\SideLoading\SideLoad.ini.
+The first file found that contains an applicable dll config entry will be used to side load the specified dll into the xex process. The side load config files allow you to specify the title id, media id, and version numbers for a dll you want to load any time a specific game is loaded. This can be used to load homebrew dlls that do things like re-implement online services for games, fix bugs, etc., any time that game is loaded. Using the various config options you can specify which versions of the game the dll applies to. For more information on the config file format see the example provided at `Hdd1:\PeerPressure\SideLoading\SideLoad.ini`.
 
 When a dll config entry that matches the game execution id is found the dll specified by that config entry will be loaded. The dll is loaded after the game xex has been loaded into memory and before the game entry point is called (before CRT init for the game has run). So your dll can hook whatever it wants in the game xex before anything executes. When the game starts up a toast notification will appear informing you the dll was loaded successfully. If you don't see the notification then the dll was not loaded and you should double check your config file.
 
