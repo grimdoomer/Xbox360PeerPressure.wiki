@@ -1,6 +1,6 @@
 To install the softmod you will need the following items:
 - A compatible console (any model except the corona or winchester models).
-- Any mechanical HDD you can connect to the console (it does not need to be formatted, genuine, etc, just any old mechanical SATA HDD will work). While some SSDs may work with the Peer Pressure exploit it's recommended to use a mechanical HDD for the best experience.
+- Any mechanical HDD you can connect to the console (it does not need to be formatted, genuine, etc, just any old mechanical SATA HDD will work). While some SSDs may work with the Peer Pressure exploit it's recommended to use a mechanical HDD for faster and more reliable boot times.
 - A USB stick formatted to FAT32.
 - The [Rock Band Blitz](https://download.digiex.net/Consoles/Xbox360/Arcade-games/RBBlitz.zip) demo.
 - The latest SoftmodInstaller.zip file from the [releases](/releases) page.
@@ -48,12 +48,24 @@ If you're using an unformatted HDD you'll first need to format it to FATX using 
 
 For a new install you can leave the default selections set, optionally you can check "Install Extras" and select xell (this will allow you to boot xell when powering on the console via the eject button), and then select "Full Install". Once the install process finishes you can click okay and then a message should appear saying the console SMC needs to be reset. Either select okay or let the 5 second timer finish and your console will be powered off. 
 
-Once it powers off wait at least 5 seconds before turning it back on so the SMC can reset itself. When your turn your console back on you should see some LEDs on the ring of light flash a few times and then the boot animation should play. If you setup a homebrew dashboard via the softmod extras the console should boot right to it, otherwise it'll boot directly to the MS dashboard. If you press the guide button on the controller, navigate over to the Settings tab, you should see a "Softmod Settings" option which can be used to configure a homebrew dashboard (among other settings). And that's it, your console now has peer pressure installed.
+Once it powers off wait at least 5 seconds before turning it back on so the SMC can reset itself. When your turn your console back on you should see some LEDs on the ring of light flash a few times and then the boot animation should play. If you setup a homebrew dashboard via the softmod extras the console should boot right to it, otherwise it'll boot to the MS dashboard.
+
+If you press the guide button on the controller, navigate over to the Settings tab, you should see a "Softmod Settings" option which can be used to configure a homebrew dashboard (among other settings). And that's it, your console now has peer pressure installed.
 
 ## Startup Repair
 
 ## Uninstall Softmod
+This menu is for uninstalling the softmod and has the following options:
+- Uninstall From Console: select this if you want to uninstall peer pressure from the console.
+- Uninstall From HDD: select this if you want to uninstall peer pressure from the HDD.
+- Keep Softmod Settings: select this option if you want to uninstall peer pressure from the HDD but want to keep the softmod settings files. The HDD will no longer be able to boot peer pressure but your settings, themes, etc., will be saved if you decide to reinstall at a later time.
+- Restore System Backup: this option will restore your system backup and is the cleanest way to uninstall peer pressure.
+- Uninstall Without Backup: this option will uninstall without using a system backup.
 
 ## Format HDD
+This menu is for formatting an unofficial HDD and can be used to format drives using the FATX file system with up to 2TBs of usable space.
+
+> [!CAUTION]
+> Formatting your HDD will erase all data that's currently on it, please make sure to backup any data you care about before formatting your HDD.
 
 ## Create System Backup
