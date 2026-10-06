@@ -25,16 +25,10 @@ The installer will print out a bunch of information, make you accept a disclaime
 > [!NOTE]
 > The softmod installer creates a log file at `BadUpdatePayload\Log.txt` on the USB stick. If you encounter errors while running the installer this log file may contain additional information about the issue.
 
-> [!IMPORTANT]
-> The NAND dump and CPU key are your console's life blood, back them up and DO NOT lose them! If anything goes wrong with your console you will need these files to recover.
-
-There's two ways to create the system backup:
-1. By selecting the "Create System Backup" option on the Install Softmod page. This will create the system backup as part of the install process.
-2. By selecting the "Create System Backup" option on the main menu. This will create the system backup without going through the install process allowing you to verify the backup is valid before continuing.
-
-Note that when creating the system backup the installer will save your console's NAND image to the USB stick, then read it back and compare it against the console to make sure it was written successfully (read twice and verify). If you want to inspect it yourself before installing the softmod you'll want to create the system backup using the "Create System Backup" option from the main menu. The system backup files can be found in the `BadUpdatePayload\SystemBackups` folder on your USB stick. The NAND image and CPU key will be saved in a folder named with console's serial number, and the HDD backup will be saved in `BadUpdatePayload\SystemBackups\HDD` using the HDD serial number as the file name.
-
 ## Install Softmod
+> [!CAUTION]
+> It's critical that you create a system backup either during or before installing peer pressure. The system backup contains your console's NAND image, CPU fuses, and HDD security sectors. You will need these to recover your console if anything goes wrong. See [System Backup](#System-Backup) for more information.
+
 This menu is for installing the softmod and has the following options:
 - Create System Backup: check this to create a system backup (NAND dump, cpu fuses, and HDD security sector backup) before installing the softmod (only applicable when doing a console or full install).
 - Disable XBL In Retail Mode: sets parental controls to prevent your console from signing in to xbox live when in retail mode. The parental control password will be set to "YYYY" if you want to override this. Note this will reset any existing parental controls for game/movie ratings.
@@ -69,3 +63,11 @@ This menu is for formatting an unofficial HDD and can be used to format drives u
 > Formatting your HDD will erase all data that's currently on it, please make sure to backup any data you care about before formatting your HDD.
 
 ## Create System Backup
+> [!IMPORTANT]
+> The NAND dump and CPU key are your console's life blood, back them up and DO NOT lose them! If anything goes wrong with your console you will need these files to recover.
+
+There's two ways to create the system backup:
+1. By selecting the "Create System Backup" option on the Install Softmod page. This will create the system backup as part of the install process.
+2. By selecting the "Create System Backup" option on the main menu. This will create the system backup without going through the install process allowing you to verify the backup is valid before continuing.
+
+Note that when creating the system backup the installer will save your console's NAND image to the USB stick, then read it back and compare it against the console to make sure it was written successfully (read twice and verify). If you want to inspect it yourself before installing the softmod you'll want to create the system backup using the "Create System Backup" option from the main menu. The system backup files can be found in the `BadUpdatePayload\SystemBackups` folder on your USB stick. The NAND image and CPU key will be saved in a folder named with console's serial number, and the HDD backup will be saved in `BadUpdatePayload\SystemBackups\HDD` using the HDD serial number as the file name.
