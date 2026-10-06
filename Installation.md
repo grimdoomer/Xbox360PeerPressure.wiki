@@ -27,7 +27,7 @@ The installer will print out a bunch of information, make you accept a disclaime
 
 ## Install Softmod
 > [!CAUTION]
-> It's critical that you create a system backup either during or before installing peer pressure. The system backup contains your console's NAND image, CPU fuses, and HDD security sectors. You will need these to recover your console if anything goes wrong. See [System Backup](#System-Backup) for more information.
+> It's critical that you create a system backup either during or before installing peer pressure. The system backup contains your console's NAND image, CPU fuses, and HDD security sectors. You will need these to recover your console if anything goes wrong. See [System Backup](#Create-System-Backup) for more information.
 
 This menu is for installing the softmod and has the following options:
 - Create System Backup: check this to create a system backup (NAND dump, cpu fuses, and HDD security sector backup) before installing the softmod (only applicable when doing a console or full install).
