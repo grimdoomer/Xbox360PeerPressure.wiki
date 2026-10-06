@@ -1,0 +1,41 @@
+To install the softmod you will need the following items:
+- A compatible console (any model except the corona or winchester models).
+- Any mechanical HDD you can connect to the console (it does not need to be formatted, genuine, etc, just any old mechanical SATA HDD will work). While some SSDs may work with the Peer Pressure exploit it's recommended to use a mechanical HDD for the best experience.
+- A USB stick formatted to FAT32.
+- The [Rock Band Blitz](https://download.digiex.net/Consoles/Xbox360/Arcade-games/RBBlitz.zip) demo.
+- The latest SoftmodInstaller.zip file from the [releases](/releases) page.
+
+# USB Stick Setup
+To setup your USB stick for install follow these steps:
+1. Format the USB stick to FAT32.
+2. Copy the "Content" folder from the RBB demo package to the root of the USB stick.
+3. Extract the SoftmodInstaller.zip package and copy the "BadUpdatePayload" and "Content" folders to the root of the USB stick. If you're asked to merge with existing folders select yes.
+4. [Optional] I recommend downloading the 17559 system update folder available [here](https://www.xbox.com/system-update-usb) so you can easily install the system extended packages if you need to format your HDD. Once the zip file is extracted copy the "$SystemUpdate" folder to the root of the USB stick.
+
+## Softmod Extras
+The softmod installer can also be used to install additional homebrew applications and set various softmod configuration options for your initial install. This makes it easy to automate the process of installing a homebrew dashboard and configuring the softmod to boot to it. In the BadUpdatePayload\SoftmodExtras folder you'll find a SoftmodExtras.ini file which acts as a catalogue file containing information on extra homebrew applications.
+
+Each item described in the ini file will appear as a selectable option when running the installer. Add as many items as you want and you can select exactly which ones to install in the installer UI. The ini file provides an example for setting up aurora and getting the installer to set it as your default dashboard (you'll need to provide the aurora files yourself). 
+
+# Running the Installer
+Plug the USB stick into your console and you should see the Rock Band Blitz demo in the Games section of the dashboard. Launch the Rock Band Blitz demo and press A at the title screen. You should see the text "Running exploit..." and the LEDs on the console's ring of light should flash a few times. After that the installer should appear on screen. If it doesn't it's likely that the USB stick wasn't setup properly and files are in the wrong location.
+
+The installer will print out a bunch of information, make you accept a disclaimer, and then you'll be at the main menu. From here you can create a system backup, install/uninstall the softmod, and format your HDD.
+
+## Install Softmod
+This menu is for installing the softmod and has the following options:
+- Create System Backup: check this to create a system backup (nand dump, cpu fuses, and hdd security sector backup) before installing the softmod (only applicable when doing a console or full install).
+- Disable XBL In Retail Mode: sets parental controls to prevent your console from signing in to xbox live when in retail mode. The parental control password will be set to "YYYY" if you want to override this. Note this will reset any existing parental controls for game/movie ratings.
+- Install Extras: check this if you setup the SoftmodExtras.ini file and want to install extra homebrew, upon checking it you'll be given a list of options for all the items setup in the SoftmodExtras.ini file.
+- Full Install: installs the console and HDD parts of the exploit, as well as any selected softmod extras, used for new installs on an unmodified console.
+- Console Only: installs only the console portion of the exploit, used when you already have a HDD with peer pressure installed on it.
+- HDD Only: installs only the HDD portion of the exploit, used when setting up a new HDD for use in a console with peer pressure already installed.
+- Extras Only: installs only the selected extra homebrew items, used when you just want to install homebrew to the HDD.
+
+## Startup Repair
+
+## Uninstall Softmod
+
+## Format HDD
+
+## Create System Backup
