@@ -56,10 +56,10 @@ For a new install you can leave the default selections set, optionally you can c
 
 When your turn your console back on you should see some LEDs on the ring of light flash a few times and then the boot animation should play. If you setup a homebrew dashboard via the softmod extras the console should boot right to it, otherwise it'll boot to the MS dashboard.
 
-If you press the guide button on the controller, navigate over to the Settings tab, you should see a "Softmod Settings" option which can be used to configure a homebrew dashboard (among other settings). And that's it, your console now has peer pressure installed.
+If you press the guide button on the controller, navigate over to the Settings tab, you should see a "Softmod Settings" option which can be used to configure a homebrew dashboard (among other settings). And that's it, your console now has peer pressure installed. I'd recommend skimming the [Softmod Settings](../../wiki/softmod-settings) page to learn more about various softmod settings you can configure.
 
 <p align="center">
-<img width="956" height="538" alt="image" src="https://github.com/user-attachments/assets/64330083-505b-4466-b7c5-146c7ccf90fe" />
+<img width="856" height="438" alt="image" src="https://github.com/user-attachments/assets/64330083-505b-4466-b7c5-146c7ccf90fe" />
 </p>
 
 ## Startup Repair
