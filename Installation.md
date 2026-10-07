@@ -2,7 +2,7 @@ To install the softmod you will need the following items:
 - A compatible console (any model except the corona or winchester models).
 - Any mechanical HDD you can connect to the console (it does not need to be formatted, genuine, etc, just any old mechanical SATA HDD will work). While some SSDs may work with the Peer Pressure exploit it's recommended to use a mechanical HDD for faster and more reliable boot times.
 - A USB stick formatted to FAT32.
-- The [Rock Band Blitz](https://download.digiex.net/Consoles/Xbox360/Arcade-games/RBBlitz.zip) demo.
+- The [Rock Band Blitz](https://download.digiex.net/Consoles/Xbox360/ArcadeArchive/RockBandBlitz.zip) demo.
 - The latest SoftmodInstaller.zip file from the [releases](/releases) page.
 
 # USB Stick Setup
