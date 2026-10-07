@@ -18,7 +18,7 @@ The softmod installer can also be used to install additional homebrew applicatio
 Each item described in the ini file will appear as a selectable option when running the installer. Add as many items as you want and you can select exactly which ones to install in the installer UI. The ini file provides an example for setting up aurora and getting the installer to set it as your default dashboard (you'll need to provide the aurora files yourself). 
 
 > [!TIP]
-> The softmod installer comes with xell pre-bundled in the SoftmodExtras folder.
+> The softmod installer comes pre-bundled with xell in the SoftmodExtras folder.
 
 # Running the Installer
 Plug the USB stick into your console and you should see the Rock Band Blitz demo in the Games section of the dashboard. Launch the Rock Band Blitz demo and press A at the title screen. You should see the text "Running exploit..." and the LEDs on the console's ring of light should flash a few times. After that the installer should appear on screen. If it doesn't it's likely that the USB stick wasn't setup properly and files are in the wrong location.
