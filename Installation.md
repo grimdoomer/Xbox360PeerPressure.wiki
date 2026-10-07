@@ -3,7 +3,7 @@ To install the softmod you will need the following items:
 - Any mechanical HDD you can connect to the console (it does not need to be formatted, genuine, etc, just any old mechanical SATA HDD will work). While some SSDs may work with the Peer Pressure exploit it's recommended to use a mechanical HDD for faster and more reliable boot times.
 - A USB stick formatted to FAT32.
 - The [Rock Band Blitz](https://download.digiex.net/Consoles/Xbox360/ArcadeArchive/RockBandBlitz.zip) demo.
-- The latest SoftmodInstaller.zip file from the [releases](/releases) page.
+- The latest SoftmodInstaller.zip file from the [releases](../../releases) page.
 
 > [!NOTE]
 > Peer Pressure can be installed on HDDs that have ABadAvatar save files without causing conflicts. Peer Pressure safely ignores the bad avatar save files when booted in softmod mode or safe mode. The bad avatar save files will still take effect when booted in retail mode.
