@@ -5,6 +5,9 @@ To install the softmod you will need the following items:
 - The [Rock Band Blitz](https://download.digiex.net/Consoles/Xbox360/ArcadeArchive/RockBandBlitz.zip) demo.
 - The latest SoftmodInstaller.zip file from the [releases](/releases) page.
 
+> [!NOTE]
+> Peer Pressure can be installed on HDDs that have ABadAvatar save files without causing conflicts. Peer Pressure safely ignores the bad avatar save files when booted in softmod mode or safe mode. The bad avatar save files will still take effect when booted in retail mode.
+
 # USB Stick Setup
 To setup your USB stick for install follow these steps:
 1. Format the USB stick to FAT32.
