@@ -7,6 +7,4 @@ The pin you need to ground is #11 as shown in the following pictures. There's a 
 <img width="301" height="539" alt="image" src="https://github.com/user-attachments/assets/25dbb42e-2c48-4b44-945a-5a54715a12ae" />
 <img width="476" height="351" alt="image" src="https://github.com/user-attachments/assets/c439a42b-8357-4395-bbad-917048f30b0e" />
 
-<img width="857" height="710" alt="image" src="https://github.com/user-attachments/assets/511b9ff8-6a12-4dda-bde8-c4048f762ab8" />
-
 
