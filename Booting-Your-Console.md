@@ -9,7 +9,7 @@ While the console is powered off, holding the sync button down while using any m
 This mode is intended to help recover from some change related to softmod settings that prevents your console from booting correctly, ex: changing boot animation settings, issues with your homebrew dashboard, etc. You can still launch your homebrew dashboard or access the softmod settings app through the guide to correct the issue.
 
 ## Retail Mode
-While the console is powered off hold down the sync button and press the power button, continue holding the sync button until the dashboard loads. This will boot your console into retail mode, in this mode the exploit does not run at all and you boot into a completely stock/unmodified OS that cannot run homebrew. This mode is intended for potential system recovery operations (or maybe XBL if it's determined to be safe).
+While the console is powered off hold down the sync button and press the power button, continue holding the sync button until the dashboard loads. This will boot your console into retail mode, in this mode the exploit does not run at all and you boot into a completely stock/unmodified OS that cannot run homebrew. This mode is intended for potential system recovery operations.
 
 > [!NOTE]
 > The boot animation will not play when booting into retail mode due to it being renamed as part of the exploit process. 
